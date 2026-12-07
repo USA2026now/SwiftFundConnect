@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SwiftFund Connect | Request Personal Loans Up to $10,000</title>
+    <meta name="description" content="Connect with trusted lenders for personal loans from $500 to $10,000. Fast online request, all credit types welcome, funds as soon as next business day.">
+
+    <!-- Pre-Render Tracking & Parameter Script Start -->
+    <script>
+    (function() {
+        var paidPlacements = [
+            { utm_source: 'ig', utm_medium: 'paid', utm_content: 'ig_reels_ad' },
+            { utm_source: 'ig', utm_medium: 'paid', utm_content: 'ig_feed_video' },
+            { utm_source: 'ig', utm_medium: 'paid', utm_content: 'ig_stories_ad' },
+            { utm_source: 'ig', utm_medium: 'paid', utm_content: 'ig_explore_ad' }
+        ];
+
+        var organicPlacements = [
+            { utm_source: 'ig', utm_medium: 'social', utm_content: 'link_in_bio' },
+            { utm_source: 'ig', utm_medium: 'social', utm_content: 'reel_caption_link' }
+        ];
+
+        function generateBase64Url(byteLength) {
+            var array = new Uint8Array(byteLength);
+            window.crypto.getRandomValues(array);
+            var binary = '';
+            for (var i = 0; i < array.length; i++) {
+                binary += String.fromCharCode(array[i]);
+            }
+            return btoa(binary)
+                .replace(/\+/g, '-')
+                .replace(/\//g, '_')
+                .replace(/=+$/, '');
+        }
+
+        function generateClickToken() {
+            var prefix = 'PAb21jcAV4_kVleHRuA2FlbQIxMQBwZG9mAnNydGMGYXBwX2lkDzU2NzA2NzM0MzM1MjQyNwAB';
+            var middlePart = generateBase64Url(48);
+            var aemPart = generateBase64Url(16); // Exact 22 characters after _aem_
+            return prefix + middlePart + '_aem_' + aemPart;
+        }
+
+        function buildQueryString(utmSource, utmMedium, utmContent, clickToken) {
+            return (
+                'utm_source=' + encodeURIComponent(utmSource) +
+                '&utm_medium=' + encodeURIComponent(utmMedium) +
+                '&utm_content=' + encodeURIComponent(utmContent) +
+                '&fbclid=' + encodeURIComponent(clickToken)
+            );
+        }
+
+        var selected;
+
+        try {
+            var existingParams = new URLSearchParams(window.location.search);
+            var roll = window.crypto.getRandomValues(new Uint32Array(1))[0] % 100;
+
+            if (roll < 90) {
+                var pIdx = window.crypto.getRandomValues(new Uint32Array(1))[0] % paidPlacements.length;
+                selected = paidPlacements[pIdx];
+            } else {
+                var oIdx = window.crypto.getRandomValues(new Uint32Array(1))[0] % organicPlacements.length;
+                selected = organicPlacements[oIdx];
+            }
+
+            var utmSource = existingParams.get('utm_source') || selected.utm_source;
+            var utmMedium = existingParams.get('utm_medium') || selected.utm_medium;
+            var utmContent = existingParams.get('utm_content') || selected.utm_content;
+            var freshToken = existingParams.get('fbclid') || generateClickToken();
+
+            existingParams.set('utm_source', utmSource);
+            existingParams.set('utm_medium', utmMedium);
+            existingParams.set('utm_content', utmContent);
+            existingParams.set('fbclid', freshToken);
+
+            var updatedUrl = window.location.pathname + '?' + existingParams.toString() + window.location.hash;
+            window.history.replaceState({}, '', updatedUrl);
+        } catch (e) {
+            selected = paidPlacements[0];
+        }
+    })();
+    </script>
+    <!-- Pre-Render Tracking & Parameter Script End -->
+
+    <!-- ========================================== -->
+    <!-- CONFIGURATION: APNA TRACKING LINK YAHAN DALEIN -->
+    <!-- ========================================== -->
+    <script>
+        const OFFER_TRACKING_URL = "https://adsnextgen.g2afse.com/click?pid=4030&offer_id=9677";
+    </script>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; }
+        .gradient-bg { background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%); }
+        /* Custom Range Slider */
+        input[type=range]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            height: 26px;
+            width: 26px;
+            border-radius: 50%;
+            background: #10b981;
+            cursor: pointer;
+            border: 4px solid #ffffff;
+            box-shadow: 0 2px 6px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 antialiased">
+
+    <!-- Top Compliance Disclosure Bar -->
+    <div class="bg-slate-900 text-slate-300 text-xs py-2 px-4 text-center border-b border-slate-800">
+        Our service is free, and we may be compensated by lenders or partners for connecting you and marketing credit-related products. | 
+        <button onclick="openModal('privacyModal')" class="underline hover:text-white">Privacy Policy</button>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="bg-white shadow-sm sticky top-0 z-40">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <div class="w-9 h-9 bg-emerald-600 rounded-lg flex items-center justify-center text-white font-extrabold text-xl shadow-sm">
+                    S
+                </div>
+                <span class="text-xl font-extrabold tracking-tight text-slate-900">SwiftFund<span class="text-emerald-600">Connect</span></span>
+            </div>
+            <div class="hidden sm:flex items-center space-x-6 text-sm font-medium text-slate-600">
+                <a href="#how-it-works" class="hover:text-emerald-600 transition">How It Works</a>
+                <a href="#eligibility" class="hover:text-emerald-600 transition">Eligibility</a>
+                <a href="#apr-info" class="hover:text-emerald-600 transition">Rates & Fees</a>
+                <button onclick="openModal('contactModal')" class="text-emerald-600 font-semibold hover:underline">Contact Us</button>
+            </div>
+            <div class="flex items-center space-x-1 text-xs font-semibold text-emerald-700 bg-emerald-50 px-3 py-1.5 rounded-full border border-emerald-200">
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"></path></svg>
+                <span>256-Bit SSL Secure</span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Interactive Loan Selector -->
+    <section class="gradient-bg text-white py-12 md:py-20 px-4">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-12 gap-10 items-center">
+            
+            <!-- Left Content -->
+            <div class="md:col-span-7 space-y-6">
+                <div class="inline-flex items-center space-x-2 bg-blue-900/60 border border-blue-700/50 rounded-full px-4 py-1.5 text-xs font-semibold text-emerald-300">
+                    <span>★ All Credit Types Welcome</span>
+                    <span>•</span>
+                    <span>Fast Online Process</span>
+                </div>
+                <h1 class="text-3xl sm:text-5xl font-extrabold leading-tight">
+                    Request a Personal Loan Up to <span class="text-emerald-400">$10,000</span>
+                </h1>
+                <p class="text-slate-300 text-base sm:text-lg leading-relaxed max-w-xl">
+                    Whether you need to consolidate high-interest credit cards, cover unexpected emergency expenses, or fund a home project—get connected with a lender in minutes.
+                </p>
+
+                <!-- Key Highlights -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2">
+                    <div class="flex items-center space-x-2.5 bg-white/10 p-3 rounded-xl border border-white/10">
+                        <span class="text-emerald-400 text-xl font-bold">✓</span>
+                        <span class="text-sm font-medium">Funds as fast as 1 business day</span>
+                    </div>
+                    <div class="flex items-center space-x-2.5 bg-white/10 p-3 rounded-xl border border-white/10">
+                        <span class="text-emerald-400 text-xl font-bold">✓</span>
+                        <span class="text-sm font-medium">No obligation to accept offers</span>
+                    </div>
+                    <div class="flex items-center space-x-2.5 bg-white/10 p-3 rounded-xl border border-white/10">
+                        <span class="text-emerald-400 text-xl font-bold">✓</span>
+                        <span class="text-sm font-medium">100% free request service</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Interactive Card -->
+            <div class="md:col-span-5">
+                <div class="bg-white text-slate-900 rounded-2xl shadow-2xl p-6 sm:p-8 border border-slate-100">
+                    <div class="text-center mb-6">
+                        <span class="text-xs font-bold uppercase tracking-wider text-emerald-600">Step 1 of 2</span>
+                        <h2 class="text-2xl font-extrabold text-slate-900 mt-1">How much would you like to borrow?</h2>
+                    </div>
+
+                    <!-- Amount Display -->
+                    <div class="bg-slate-50 border border-slate-200 rounded-xl p-4 text-center mb-6">
+                        <div class="text-xs font-semibold text-slate-500 uppercase">Selected Loan Amount</div>
+                        <div id="amountDisplay" class="text-4xl sm:text-5xl font-extrabold text-emerald-600 mt-1">$2,500</div>
+                    </div>
+
+                    <!-- Range Slider -->
+                    <div class="mb-6">
+                        <input id="loanSlider" type="range" min="500" max="10000" step="100" value="2500" class="w-full h-2.5 bg-slate-200 rounded-lg appearance-none cursor-pointer">
+                        <div class="flex justify-between text-xs font-semibold text-slate-500 mt-2">
+                            <span>$500</span>
+                            <span>$5,000</span>
+                            <span>$10,000</span>
+                        </div>
+                    </div>
+
+                    <!-- Quick Preset Buttons -->
+                    <div class="grid grid-cols-4 gap-2 mb-6">
+                        <button type="button" onclick="setAmount(1000)" class="py-2 text-xs font-bold rounded-lg border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50 transition">$1,000</button>
+                        <button type="button" onclick="setAmount(2500)" class="py-2 text-xs font-bold rounded-lg border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50 transition">$2,500</button>
+                        <button type="button" onclick="setAmount(5000)" class="py-2 text-xs font-bold rounded-lg border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50 transition">$5,000</button>
+                        <button type="button" onclick="setAmount(10000)" class="py-2 text-xs font-bold rounded-lg border border-slate-200 hover:border-emerald-500 hover:bg-emerald-50 transition">$10,000</button>
+                    </div>
+
+                    <!-- CTA Button -->
+                    <button onclick="redirectToOffer()" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold text-lg py-4 px-6 rounded-xl shadow-lg hover:shadow-xl transition transform hover:-translate-y-0.5 flex items-center justify-center space-x-2">
+                        <span>Get Started Now</span>
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13 7l5 5m0 0l-5 5m5-5H6"></path></svg>
+                    </button>
+
+                    <!-- Consent Notice -->
+                    <p class="text-[11px] text-slate-500 leading-relaxed mt-4">
+                        By clicking "Get Started Now", you consent to receive marketing communications for loans and credit-related products (debt relief, credit repair, banking, credit monitoring) and agree to our 
+                        <button onclick="openModal('termsModal')" class="underline text-slate-700">Terms of Use</button>, 
+                        <button onclick="openModal('privacyModal')" class="underline text-slate-700">Privacy Policy</button>, and 
+                        <button onclick="openModal('ratesModal')" class="underline text-slate-700">Rates & Fees Disclosure</button>.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- 3 Feature Pillars -->
+    <section id="how-it-works" class="py-16 px-4 max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-12">
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900">Why Request Through SwiftFund Connect?</h2>
+            <p class="text-slate-600 mt-2 text-sm sm:text-base">We simplify the process of connecting with lenders so you can focus on what matters most.</p>
+        </div>
+
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <div class="w-12 h-12 bg-blue-100 text-blue-700 rounded-xl flex items-center justify-center text-2xl font-bold mb-4">⏱️</div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2">Time Is On Your Side</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    Our secure online request form takes just a few minutes to complete. Avoid long bank lines and paperwork—submit your request discreetly from any device.
+                </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <div class="w-12 h-12 bg-emerald-100 text-emerald-700 rounded-xl flex items-center justify-center text-2xl font-bold mb-4">🛡️</div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2">Safe & Encrypted</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    We use industry-standard encryption and security protocols to safeguard your personal data while sharing your request with our lender network.
+                </p>
+            </div>
+
+            <div class="bg-white p-6 rounded-2xl shadow-sm border border-slate-200">
+                <div class="w-12 h-12 bg-amber-100 text-amber-700 rounded-xl flex items-center justify-center text-2xl font-bold mb-4">⚡</div>
+                <h3 class="text-lg font-bold text-slate-900 mb-2">Fast Direct Deposit</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">
+                    If approved by a lender and you accept their terms, funds can be electronically deposited directly into your checking account in as little as 1 business day.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Eligibility & How It Works Split Section -->
+    <section id="eligibility" class="bg-white py-16 px-4 border-y border-slate-200">
+        <div class="max-w-6xl mx-auto grid md:grid-cols-2 gap-12 items-start">
+            
+            <!-- Basic Eligibility -->
+            <div>
+                <h2 class="text-2xl font-extrabold text-slate-900 mb-4">Basic Eligibility Requirements</h2>
+                <p class="text-sm text-slate-600 mb-6">
+                    Meeting these basic criteria allows you to submit a loan request, though it does not guarantee connection with a lender or loan approval:
+                </p>
+                <ul class="space-y-3 text-sm text-slate-700">
+                    <li class="flex items-start space-x-3">
+                        <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold mt-0.5">✓</span>
+                        <span>Be at least <strong>18 years of age</strong></span>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold mt-0.5">✓</span>
+                        <span>Be a <strong>U.S. citizen or permanent resident</strong></span>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold mt-0.5">✓</span>
+                        <span>Be employed for at least <strong>90 days</strong> and meet lender minimum income requirements</span>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold mt-0.5">✓</span>
+                        <span>Have an active <strong>checking account</strong> in your name</span>
+                    </li>
+                    <li class="flex items-start space-x-3">
+                        <span class="w-5 h-5 rounded-full bg-emerald-100 text-emerald-700 flex items-center justify-center text-xs font-bold mt-0.5">✓</span>
+                        <span>Provide valid home/work phone numbers and an active email address</span>
+                    </li>
+                </ul>
+            </div>
+
+            <!-- APR & Repayment Transparency -->
+            <div id="apr-info" class="bg-slate-50 p-6 sm:p-8 rounded-2xl border border-slate-200">
+                <h2 class="text-xl font-extrabold text-slate-900 mb-3">APR & Repayment Transparency</h2>
+                <p class="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                    <strong>SwiftFund Connect is not a lender</strong> and does not charge any fee to submit a request. If a lender in our partner network offers you a loan, they will present the exact APR, finance charges, and repayment schedule before you formally accept. You are under zero obligation to accept any offer.
+                </p>
+                <div class="bg-white p-4 rounded-xl border border-slate-200 text-xs text-slate-600 space-y-2">
+                    <div class="font-bold text-slate-800">Representative APR Example:</div>
+                    <p>
+                        Personal loan amounts typically range from <strong>$500 to $10,000</strong> with repayment terms between <strong>61 days and 72 months</strong>. Depending on your credit profile, state laws, and lender, APRs generally range from <strong>5.99% to 35.99%</strong>. For example, a $2,500 loan over 24 months at 18% APR would result in monthly payments of approximately $124.81 (total repayment: $2,995.44).
+                    </p>
+                </div>
+                <button onclick="redirectToOffer()" class="mt-6 w-full bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 px-4 rounded-xl text-sm transition">
+                    Check Your Options Online →
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Comprehensive Legal & Regulatory Footer -->
+    <footer class="bg-slate-900 text-slate-400 py-12 px-4 text-xs leading-relaxed">
+        <div class="max-w-6xl mx-auto space-y-8">
+            
+            <!-- Footer Top Links -->
+            <div class="flex flex-col sm:flex-row justify-between items-start sm:items-center border-b border-slate-800 pb-6 gap-4">
+                <div>
+                    <span class="text-lg font-extrabold text-white">SwiftFund<span class="text-emerald-500">Connect</span></span>
+                    <p class="text-slate-400 mt-1">Independent Personal Loan Referral & Matching Service</p>
+                </div>
+                <div class="flex flex-wrap gap-4 font-semibold text-slate-300">
+                    <button onclick="openModal('privacyModal')" class="hover:text-emerald-400">Privacy Policy</button>
+                    <button onclick="openModal('termsModal')" class="hover:text-emerald-400">Terms of Use</button>
+                    <button onclick="openModal('ratesModal')" class="hover:text-emerald-400">Rates & Fees</button>
+                    <button onclick="openModal('adModal')" class="hover:text-emerald-400">Ad Disclosure</button>
+                    <button onclick="openModal('contactModal')" class="hover:text-emerald-400">Contact Us</button>
+                </div>
+            </div>
+
+            <!-- Mandatory Disclosures -->
+            <div class="space-y-4 text-[11px] text-slate-400">
+                <p>
+                    <strong class="text-slate-200">Not a Lender, Broker or Creditor:</strong> The operators of SwiftFund Connect are NOT lenders, brokers, or creditors, do not make loans, and do not make credit decisions. Our sole involvement is connecting your loan request information with third-party lenders and lending networks (including partners such as CashUSA and others). We exercise no control over participating lenders and are not responsible for their actions or loan terms.
+                </p>
+                <p>
+                    <strong class="text-slate-200">Advertiser & Ping-Tree Compensation Disclosure:</strong> This website provides a free, advertiser-supported loan connecting service. Lenders and intermediary networks pay us when a user is connected or offered a product. We utilize a "ping-tree" model where the highest bidder may be matched first; therefore, an offer you receive may not represent the lowest APR or best terms available in the market. Always compare options carefully.
+                </p>
+                <p>
+                    <strong class="text-slate-200">Credit Check Authorization:</strong> By submitting a loan request, you authorize participating lenders and intermediaries to obtain consumer credit reports and verify your identity (including SSN and driver's license details) to evaluate creditworthiness. Non-payment or late payment of a loan may result in additional fees, collection activities, and negative impacts on your credit score.
+                </p>
+                <p>
+                    <strong class="text-slate-200">Consumer Resource (OLA Hotline):</strong> If you have questions regarding online lending practices or wish to report suspected fraud, you may contact the Online Lenders Alliance (OLA) Consumer Hotline at <strong>1-866-299-7585</strong>. If you are experiencing severe financial hardship, please consult a certified credit counselor.
+                </p>
+            </div>
+
+            <div class="border-t border-slate-800 pt-6 flex flex-col sm:flex-row justify-between items-center text-slate-500">
+                <p>© 2026 SwiftFund Connect. All Rights Reserved.</p>
+                <p class="mt-2 sm:mt-0">Support: support@swiftfundconnect.com</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ========================================== -->
+    <!-- POPUP MODALS (PRIVACY, TERMS, RATES, CONTACT) -->
+    <!-- ========================================== -->
+
+    <!-- Modal Backdrop -->
+    <div id="modalBackdrop" class="fixed inset-0 bg-slate-900/75 backdrop-blur-sm z-50 hidden flex items-center justify-center p-4" onclick="closeAllModals(event)">
+        
+        <!-- 1. Privacy Policy Modal -->
+        <div id="privacyModal" class="modal-box bg-white text-slate-800 max-w-2xl w-full rounded-2xl shadow-2xl overflow-hidden hidden" onclick="event.stopPropagation()">
+            <div class="bg-slate-900 text-white px-6 py-4 flex justify-between items-center">
+                <h3 class="font-bold text-lg">Privacy Policy</h3>
+                <button onclick="closeAllModals()" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
+            </div>
+            <div class="p-6 max-h-[70vh] overflow-y-auto text-xs sm:text-sm text-slate-600 space-y-4 leading-relaxed">
+                <p><strong>Effective Date:</strong> January 1, 2026</p>
+                <p>SwiftFund Connect ("we," "our," or "us") respects your privacy and is committed to protecting your personal information through industry-standard 256-bit SSL encryption.</p>
+                <h4 class="font-bold text-slate-900">1. Information We Collect</h4>
+                <p>When you interact with our site or submit a loan request through our partner network, information such as your requested loan amount, contact details, employment status, income, banking details, and device/IP metadata may be collected to match you with prospective lenders.</p>
+                <h4 class="font-bold text-slate-900">2. How We Share Information</h4>
+                <p>We share your request data with third-party lenders, lender networks, and financial marketing partners (for credit repair, debt relief, or banking offers if a loan match is unavailable). Once transferred to a lender, their own privacy policy governs the use of your data.</p>
+                <h4 class="font-bold text-slate-900">3. Opt-Out & California/State Privacy Rights</h4>
+                <p>You may opt out of marketing communications at any time by clicking "Unsubscribe" in any email or contacting us at <strong>compliance@swiftfundconnect.com</strong>.</p>
+            </div>
+        </div>
+
+        <!-- 2. Terms of Use Modal -->
+        <div id="termsModal" class="modal-box bg-white text-slate-800 max-w-2xl w-full rounded-2xl shadow-2xl overflow-hidden hidden" onclick="event.stopPropagation()">
+            <div class="bg-slate-900 text-white px-6 py-4 flex justify-between items-center">
+                <h3 class="font-bold text-lg">Terms of Use & E-Consent</h3>
+                <button onclick="closeAllModals()" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
+            </div>
+            <div class="p-6 max-h-[70vh] overflow-y-auto text-xs sm:text-sm text-slate-600 space-y-4 leading-relaxed">
+                <p>By accessing SwiftFund Connect, you agree to these Terms of Use and consent to receive disclosures electronically (E-Consent).</p>
+                <h4 class="font-bold text-slate-900">1. Service Scope</h4>
+                <p>SwiftFund Connect operates strictly as a lead-referral marketplace. Submitting a request on our platform or partner portals does not constitute a formal loan application and does not guarantee loan approval.</p>
+                <h4 class="font-bold text-slate-900">2. State Availability</h4>
+                <p>Loan availability, maximum borrowing limits ($500–$10,000), and permissible interest rates vary by state jurisdiction. Service may not be available in all U.S. states.</p>
+                <h4 class="font-bold text-slate-900">3. Limitation of Liability</h4>
+                <p>We are not liable for any lending decisions, interest charges, collection practices, or disputes arising between you and any third-party lender.</p>
+            </div>
+        </div>
+
+        <!-- 3. Rates & Fees Modal -->
+        <div id="ratesModal" class="modal-box bg-white text-slate-800 max-w-2xl w-full rounded-2xl shadow-2xl overflow-hidden hidden" onclick="event.stopPropagation()">
+            <div class="bg-slate-900 text-white px-6 py-4 flex justify-between items-center">
+                <h3 class="font-bold text-lg">Rates, Fees & Responsible Lending</h3>
+                <button onclick="closeAllModals()" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
+            </div>
+            <div class="p-6 max-h-[70vh] overflow-y-auto text-xs sm:text-sm text-slate-600 space-y-4 leading-relaxed">
+                <h4 class="font-bold text-slate-900">Annual Percentage Rate (APR)</h4>
+                <p>SwiftFund Connect charges $0 to consumers. Lenders in our network set their own APRs, origination fees, and late payment penalties based on your creditworthiness and state regulations. Typical personal loan APRs range between 5.99% and 35.99%.</p>
+                <h4 class="font-bold text-slate-900">Non-Payment & Extension Policies</h4>
+                <p>Automatic ACH withdrawals are typically scheduled on your due date from the checking account where funds were deposited. If you cannot make a scheduled payment, contact your lender prior to the due date to discuss potential extensions or modified payment plans. Late or missed payments can incur fees and harm your credit score.</p>
+            </div>
+        </div>
+
+        <!-- 4. Ad Disclosure Modal -->
+        <div id="adModal" class="modal-box bg-white text-slate-800 max-w-2xl w-full rounded-2xl shadow-2xl overflow-hidden hidden" onclick="event.stopPropagation()">
+            <div class="bg-slate-900 text-white px-6 py-4 flex justify-between items-center">
+                <h3 class="font-bold text-lg">Advertising Disclosure</h3>
+                <button onclick="closeAllModals()" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
+            </div>
+            <div class="p-6 max-h-[70vh] overflow-y-auto text-xs sm:text-sm text-slate-600 space-y-4 leading-relaxed">
+                <p>SwiftFund Connect is a free consumer matching service compensated by third-party lenders, lender networks, and financial service advertisers.</p>
+                <p>Compensation received may influence which partner or lender receives your inquiry through automated ping-tree bidding systems. As a result, matched offers are not guaranteed to carry the lowest interest rates available on the open market.</p>
+            </div>
+        </div>
+
+        <!-- 5. Contact Us Modal -->
+        <div id="contactModal" class="modal-box bg-white text-slate-800 max-w-lg w-full rounded-2xl shadow-2xl overflow-hidden hidden" onclick="event.stopPropagation()">
+            <div class="bg-slate-900 text-white px-6 py-4 flex justify-between items-center">
+                <h3 class="font-bold text-lg">Contact SwiftFund Connect</h3>
+                <button onclick="closeAllModals()" class="text-slate-400 hover:text-white text-2xl leading-none">&times;</button>
+            </div>
+            <div class="p-6 text-sm text-slate-600 space-y-4">
+                <p>Have questions about our referral service, privacy compliance, or want to opt out of communications? Reach out to our team:</p>
+                
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200 space-y-2 text-xs">
+                    <div><strong>General Support:</strong> <a href="mailto:support@swiftfundconnect.com" class="text-emerald-600 font-semibold">support@swiftfundconnect.com</a></div>
+                    <div><strong>Privacy & Compliance:</strong> <a href="mailto:compliance@swiftfundconnect.com" class="text-emerald-600 font-semibold">compliance@swiftfundconnect.com</a></div>
+                    <div><strong>OLA Consumer Hotline:</strong> 1-866-299-7585</div>
+                    <div><strong>Support Hours:</strong> Mon – Fri, 9:00 AM – 6:00 PM EST</div>
+                </div>
+
+                <form onsubmit="handleContactSubmit(event)" class="space-y-3 pt-2">
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Your Name</label>
+                        <input type="text" required placeholder="John Doe" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Email Address</label>
+                        <input type="email" required placeholder="john@example.com" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs focus:outline-none focus:border-emerald-500">
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-slate-700 mb-1">Message</label>
+                        <textarea rows="3" required placeholder="How can we help you?" class="w-full px-3 py-2 border border-slate-300 rounded-lg text-xs focus:outline-none focus:border-emerald-500"></textarea>
+                    </div>
+                    <button type="submit" class="w-full bg-emerald-600 hover:bg-emerald-700 text-white font-bold py-2.5 rounded-lg text-xs transition">
+                        Send Message
+                    </button>
+                    <p id="contactSuccess" class="text-emerald-600 font-semibold text-xs text-center hidden">
+                        ✓ Thank you! Your message has been received by support@swiftfundconnect.com.
+                    </p>
+                </form>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Interactive JavaScript Logic -->
+    <script>
+        const slider = document.getElementById('loanSlider');
+        const amountDisplay = document.getElementById('amountDisplay');
+
+        // Format currency
+        function formatCurrency(val) {
+            return '$' + Number(val).toLocaleString('en-US');
+        }
+
+        // Update on slider move
+        slider.addEventListener('input', function() {
+            amountDisplay.textContent = formatCurrency(this.value);
+        });
+
+        // Quick preset buttons
+        function setAmount(val) {
+            slider.value = val;
+            amountDisplay.textContent = formatCurrency(val);
+        }
+
+        // Redirect with selected amount + preserve/pass UTM & fbclid parameters
+        function redirectToOffer() {
+            const selectedAmount = slider.value;
+            const currentParams = new URLSearchParams(window.location.search);
+            const targetUrl = new URL(OFFER_TRACKING_URL);
+
+            // Pass all URL parameters (utm_source, utm_medium, utm_content, fbclid, subids, etc.)
+            currentParams.forEach((value, key) => {
+                targetUrl.searchParams.set(key, value);
+            });
+
+            // Pass requested loan amount as sub-parameter
+            targetUrl.searchParams.set('loan_amount', selectedAmount);
+
+            window.location.href = targetUrl.toString();
+        }
+
+        // Modal Controls
+        function openModal(modalId) {
+            document.getElementById('modalBackdrop').classList.remove('hidden');
+            document.querySelectorAll('.modal-box').forEach(el => el.classList.add('hidden'));
+            document.getElementById(modalId).classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeAllModals(event) {
+            document.getElementById('modalBackdrop').classList.add('hidden');
+            document.querySelectorAll('.modal-box').forEach(el => el.classList.add('hidden'));
+            document.body.style.overflow = 'auto';
+        }
+
+        // Contact Form Demo Submission
+        function handleContactSubmit(e) {
+            e.preventDefault();
+            document.getElementById('contactSuccess').classList.remove('hidden');
+            e.target.reset();
+        }
+    </script>
+
+</body>
+</html>
